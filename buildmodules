@@ -2,7 +2,7 @@
 curVer=4.3
 
 # ADJUST THIS WHEN CHANGE THE BUILD
-numModules=11
+numModules=12
 distDir="../Distribution/Microsoft.VC140/64bit"
 
 if [ $# -gt 0 ] ; then
