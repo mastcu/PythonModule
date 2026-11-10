@@ -67,7 +67,10 @@ if [ $? -ne 0 ] ; then echo "Error building for 3.11" ; exit 1 ; fi
 if [ $? -ne 0 ] ; then echo "Error building for 3.12" ; exit 1 ; fi
 "C:/Program Files/Python313/python" setup.py build
 if [ $? -ne 0 ] ; then echo "Error building for 3.13" ; exit 1 ; fi
+"C:/Program Files/Python314/python" setup.py build
+if [ $? -ne 0 ] ; then echo "Error building for 3.14" ; exit 1 ; fi
 # Open terminal as Admin and "C:/Program Files/Pythonxxx/Scripts/pip" install setuptools
+# Add new version to about_scripts
 
 cp build/lib*/*cp*pyd PythonModules
 cp build/lib.win32-2.7/serialem.pyd PythonModules/2.7
