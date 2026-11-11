@@ -2,7 +2,7 @@
 curVer=4.3
 
 # ADJUST THIS WHEN CHANGE THE BUILD
-numModules=12
+numModules=10
 distDir="../Distribution/Microsoft.VC140/64bit"
 
 if [ $# -gt 0 ] ; then
@@ -49,12 +49,12 @@ mkdir PythonModules/3.4-64
 if [ $? -ne 0 ] ; then echo "Error building for 2.7" ; exit 1 ; fi
 "C:/Program Files (x86)/Python34/python" setup.py build
 if [ $? -ne 0 ] ; then echo "Error building for 3.4-32" ; exit 1 ; fi
-"C:/Program Files (x86)/Python35/python" setup.py build
-if [ $? -ne 0 ] ; then echo "Error building for 3.5-32" ; exit 1 ; fi
+#"C:/Program Files (x86)/Python35/python" setup.py build
+#if [ $? -ne 0 ] ; then echo "Error building for 3.5-32" ; exit 1 ; fi
 "C:/Program Files/Python34/python" setup.py build
 if [ $? -ne 0 ] ; then echo "Error building for 3.4-64" ; exit 1 ; fi
-"C:/Program Files/Python35/python" setup.py build
-if [ $? -ne 0 ] ; then echo "Error building for 3.5-64" ; exit 1 ; fi
+#"C:/Program Files/Python35/python" setup.py build
+#if [ $? -ne 0 ] ; then echo "Error building for 3.5-64" ; exit 1 ; fi
 "C:/Program Files/Python36/python" setup.py build
 if [ $? -ne 0 ] ; then echo "Error building for 3.6" ; exit 1 ; fi
 "C:/Program Files/Python38/python" setup.py build
@@ -71,6 +71,8 @@ if [ $? -ne 0 ] ; then echo "Error building for 3.13" ; exit 1 ; fi
 if [ $? -ne 0 ] ; then echo "Error building for 3.14" ; exit 1 ; fi
 # Open terminal as Admin and "C:/Program Files/Pythonxxx/Scripts/pip" install setuptools
 # Add new version to about_scripts
+# Fix numModules at top when this changes
+# Make sure deprecated ones are actually removed
 
 cp build/lib*/*cp*pyd PythonModules
 cp build/lib.win32-2.7/serialem.pyd PythonModules/2.7
