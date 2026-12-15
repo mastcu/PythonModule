@@ -1,5 +1,5 @@
 #!/bin/bash
-curVer=4.3
+curVer=4.4
 
 # ADJUST THIS WHEN CHANGE THE BUILD
 numModules=9
