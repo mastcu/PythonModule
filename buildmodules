@@ -2,7 +2,7 @@
 curVer=4.3
 
 # ADJUST THIS WHEN CHANGE THE BUILD
-numModules=10
+numModules=9
 distDir="../Distribution/Microsoft.VC140/64bit"
 
 if [ $# -gt 0 ] ; then
@@ -55,8 +55,8 @@ if [ $? -ne 0 ] ; then echo "Error building for 3.4-32" ; exit 1 ; fi
 if [ $? -ne 0 ] ; then echo "Error building for 3.4-64" ; exit 1 ; fi
 #"C:/Program Files/Python35/python" setup.py build
 #if [ $? -ne 0 ] ; then echo "Error building for 3.5-64" ; exit 1 ; fi
-"C:/Program Files/Python36/python" setup.py build
-if [ $? -ne 0 ] ; then echo "Error building for 3.6" ; exit 1 ; fi
+#"C:/Program Files/Python36/python" setup.py build
+#if [ $? -ne 0 ] ; then echo "Error building for 3.6" ; exit 1 ; fi
 "C:/Program Files/Python38/python" setup.py build
 if [ $? -ne 0 ] ; then echo "Error building for 3.8" ; exit 1 ; fi
 "C:/Program Files/Python39/python" setup.py build
